@@ -1,0 +1,1 @@
+"Please initialize by reading stash.json, arch.md, and feature.md. Let's move forward and write the actual rdflib graph parsing and disk serialization logic to connect this layout to a real KMDS knowledge base file."

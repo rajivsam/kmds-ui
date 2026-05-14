@@ -1,0 +1,22 @@
+[project]
+name = "kmds-ui"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "rajivsam", email = "rajiv.sambasivan@r2-ds.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dash>=4.1.0",
+    "dash-bootstrap-components>=2.0.4",
+    "kmds>=0.4.2",
+    "pandas>=3.0.3",
+]
+
+[project.scripts]
+kmds-ui = "kmds_ui:main"
+
+[build-system]
+requires = ["uv_build>=0.9.26,<0.10.0"]
+build-backend = "uv_build"
